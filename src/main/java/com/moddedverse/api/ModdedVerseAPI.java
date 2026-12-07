@@ -73,7 +73,7 @@ public final class ModdedVerseAPI extends JavaPlugin {
      * Called when ModdedVerseItems disables.
      */
     public static void unregisterItemAPI() {
-        blockAPI = null;
+        itemAPI = null;
     }
 
     /**
