@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.moddedverse"
-version = "1.0.11"
+version = "1.0.12"
 description = "ModdedVerseAPI"
 
 repositories {
